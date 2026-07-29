@@ -1,0 +1,19 @@
+#map {
+	height: 70vh;
+	min-height: 380px;
+	border-radius: 5px;
+}
+
+/* Leaflet ships its own font stack; style.css otherwise forces Playfair on
+   everything, including the zoom controls' +/- glyphs. */
+.leaflet-container, .leaflet-container * {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+#daylist h5 {
+	font-size: 1.1rem;
+}
+
+#daylist p {
+	margin-bottom: 0;
+}

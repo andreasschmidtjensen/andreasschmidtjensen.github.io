@@ -25,6 +25,11 @@
     <link rel="stylesheet" href="{{ site.baseurl }}/style.css">
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
 
+    <!-- Extra stylesheets, set per page via "stylesheets:" in the front matter -->
+    {% for stylesheet in page.stylesheets %}
+    <link rel="stylesheet" href="{{ site.baseurl }}{{ stylesheet }}">
+    {% endfor %}
+
 
   </head>
 
